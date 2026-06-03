@@ -1,0 +1,2 @@
+# dex-ime
+SamsungDexのIME
